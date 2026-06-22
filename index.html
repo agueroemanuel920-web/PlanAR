@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PlanAR - Login</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background-color: #e6e6e6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .login{
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 4px 4px 10px gray;
+            text-align: center;
+        }
+
+        input{
+            width: 200px;
+            padding: 8px;
+            margin: 8px;
+        }
+
+        button{
+            padding: 10px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: blue;
+        }
+
+        #mensaje{
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login">
+        <h1>PlanAR</h1>
+
+        <input type="text" id="usuario" placeholder="Usuario">
+        <br>
+
+        <input type="password" id="clave" placeholder="Contraseña">
+        <br>
+
+        <button onclick="ingresar()">Ingresar</button>
+
+        <p id="mensaje"></p>
+    </div>
+
+    <script>
+        function ingresar(){
+
+            let usuario = document.getElementById("usuario").value;
+            let clave = document.getElementById("clave").value;
+
+            if(usuario == "" || clave == ""){
+                document.getElementById("mensaje").textContent =
+                "Complete todos los campos";
+            }
+            else{
+                window.location.href = "eventos.html";
+            }
+        }
+    </script>
+
+</body>
+</html>
